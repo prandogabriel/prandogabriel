@@ -14,12 +14,12 @@
 <!--START_SECTION:waka-->
 
 ```golang
-From: 18 November 2026 - To: 18 December 2026
+From: 19 November 2026 - To: 19 December 2026
 
-Total Time: 22 hrs 33 mins
+Total Time: 21 hrs 18 mins
 
-TypeScript   13 hrs 3 mins         ███████████▓░░░░░░░░░░░░░   46.78 %
-Other        5 hrs 21 mins         ████▓░░░░░░░░░░░░░░░░░░░░   19.18 %
+TypeScript   11 hrs 53 mins        ███████████▒░░░░░░░░░░░░░   45.25 %
+Other        4 hrs 58 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.93 %
 ```
 
 <!--END_SECTION:waka-->
