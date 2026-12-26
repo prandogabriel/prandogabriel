@@ -14,14 +14,14 @@
 <!--START_SECTION:waka-->
 
 ```golang
-From: 24 November 2026 - To: 24 December 2026
+From: 25 November 2026 - To: 25 December 2026
 
-Total Time: 16 hrs 53 mins
+Total Time: 13 hrs 9 mins
 
-TypeScript   5 hrs 51 mins         ███████▓░░░░░░░░░░░░░░░░░   30.10 %
-Markdown     4 hrs 46 mins         ██████░░░░░░░░░░░░░░░░░░░   24.56 %
-JSON         3 hrs 35 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.46 %
-Other        2 hrs 34 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.27 %
+TypeScript   4 hrs 51 mins         ████████▒░░░░░░░░░░░░░░░░   32.87 %
+Markdown     3 hrs 34 mins         ██████░░░░░░░░░░░░░░░░░░░   24.10 %
+JSON         2 hrs 25 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.40 %
+Other        1 hr 38 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.06 %
 ```
 
 <!--END_SECTION:waka-->
